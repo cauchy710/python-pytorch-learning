@@ -2,7 +2,7 @@
 
 我从 Python 数据处理和面向对象编程学起，逐步练习数组运算、神经网络与模型训练，为算法和模型训练相关实习做准备。这里保留我的学习过程，也按知识顺序整理成可以逐节运行的笔记。
 
-**从这里开始** · [Python](01-Python/README.md) → [NumPy](02-NumPy/README.md) → [PyTorch 学习计划](03-PyTorch/README.md)
+**从这里开始** · [Python](01-Python/README.md) → [NumPy](02-NumPy/README.md) → [PyTorch](03-PyTorch/README.md)
 
 点击标题阅读笔记，点击 **Colab** 在线运行。修改后用「文件 → 在 GitHub 中保存副本」，核对分支与完整路径。[查看保存步骤](docs/02-Colab使用指南.md)
 
@@ -43,9 +43,9 @@
 
 ## 03 · PyTorch
 
-正在参考 [PyTorch 官方 Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)，从张量到模型保存的笔记待整理。[查看章节安排](03-PyTorch/README.md)
+参考资料：[PyTorch 官方教程 · Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)
 
-后续计划结合李沐等人的[《动手学深度学习》](https://zh.d2l.ai/)学习深度学习，再整理独立训练项目。
+[我的 PyTorch 笔记](03-PyTorch/01-Learn-the-Basics/README.md)
 
 ## 学习记录与工具
 

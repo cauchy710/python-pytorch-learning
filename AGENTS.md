@@ -11,6 +11,8 @@
 
 ## 维护笔记
 
+目录只列作者实际提交的个人笔记。参考资料仅标明来源并附跳转链接，不展开官方课程表或预设学习任务。
+
 - 课程顺序见 [Python](01-Python/README.md)、[NumPy](02-NumPy/README.md)、[PyTorch](03-PyTorch/README.md)。目录按教学顺序排列，[学习日志](docs/05-学习日志.md)按实际学习或提交日期记录。不要把课程计划写成已完成的学习经历。
 - 作者主要通过 [Colab 保存副本到 GitHub](docs/02-Colab使用指南.md)。新增笔记参考[模板使用指南](docs/03-Notebook学习模板使用指南.md)与[写作规范](docs/04-Notebook写作规范.md)，复制[模板](docs/templates/Notebook学习模板.ipynb)后另存。保留现有编号和路径，除非任务需要调整。
 - 新增、移动或改名时，一并检查首页、章节目录、相邻笔记导航和 Colab 入口。Markdown 文档优先使用相对路径。Colab 链接用 `https://colab.research.google.com/github/cauchy710/python-pytorch-learning/blob/main/` 加上按 URL 编码的仓库相对路径，保留斜杠。
