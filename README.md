@@ -10,6 +10,10 @@
 
 [廖雪峰《Python 教程》](https://liaoxuefeng.com/books/python/introduction/index.html) 与 ChatGPT 辅助讲解、练习
 
+### Python 入门
+
+[Python 入门与环境笔记](Python学习笔记_Colab交互版/README.md) · 13 讲、导读与环境笔记、3 篇附录，每篇均有 Open in Colab 按钮。
+
 ### 基础语法与数据处理
 
 | 阅读笔记 | 练习重点 | 在线运行 |
