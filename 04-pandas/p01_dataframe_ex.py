@@ -1,12 +1,12 @@
 import pandas as pd
 
 data={'run_id':['R01','R02','R03'],
-      'model':['MLP','MLP','MLP'],
+      'model':['MLP','MLP','CNN'],
       'lr':[0.01,0.001,0.005],
       'seed':[42,42,100]
       }
 
-runs=pd.DataFrame(data,index=['R01','R02','R03'])
+runs=pd.DataFrame(data)
 print(runs)
 
 print(type(runs))
