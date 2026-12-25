@@ -2,13 +2,10 @@
 
 [协作指南](../AGENTS.md) · [课程首页](../README.md) · [学习日志](05-学习日志.md)
 
-## Python 入门笔记
+## 当前状态
 
-[Python 入门与环境笔记](../Python学习笔记_Colab交互版/README.md) 已独立收录，包含本机环境、第 01–13 讲及三篇附录。目录和每篇笔记顶部均有 Colab 入口。
-
-## 当前状态 · 2026-12-14
-
-- 目录整理已完成，基准提交为 `02c3f9d`。Python 基础 5 篇、面向对象 5 篇、NumPy 4 篇。每篇已有 Colab 入口和章节导航。
+- [Python 学习目录](../01-Python/README.md) 统一收录 28 篇原笔记，含高级函数与三篇附录。旧路径已更换，Colab 保存副本时以新目录为准。
+- NumPy 4 篇。每篇已有 Colab 入口和章节导航。
 - [PyTorch Learn the Basics](../03-PyTorch/01-Learn-the-Basics/README.md) 仅保留参考链接，尚未收录个人 PyTorch 笔记。深度学习与独立项目仍在规划中。
 - 作者在 Colab 写作，通过「在 GitHub 中保存副本」提交。模板和[使用说明](03-Notebook学习模板使用指南.md)已就绪。
 
