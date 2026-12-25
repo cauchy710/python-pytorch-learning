@@ -1,6 +1,6 @@
 import pandas as pd
 
-data={
+data={'run_id':['R01','R02','R03'],
       'model':['MLP','MLP','MLP'],
       'lr':[0.01,0.001,0.005],
       'seed':[42,42,100]
