@@ -4,7 +4,13 @@
 
 **从这里开始** · [Python](01-Python/README.md) → [NumPy](02-NumPy/README.md) → [PyTorch](03-PyTorch/README.md)
 
-点击标题阅读笔记，点击 **Colab** 在线运行。修改后用「文件 → 在 GitHub 中保存副本」，核对分支与完整路径。[查看保存步骤](docs/02-Colab使用指南.md)
+## 用 Colab 运行笔记
+
+1. 在目录点击 **Colab**，或打开一讲，点击顶部的 **Open in Colab**。按提示登录 Google 账号。
+2. 从上往下点击代码左侧的 ▶，或按 **Shift + Enter** 运行当前单元并跳到下一个。首次运行时等待连接完成。
+3. 想保留练习结果，先选「文件 → 在云端硬盘中保存副本」，再在副本里修改和运行。
+
+[如何把修改保存到 GitHub](docs/02-Colab使用指南.md)
 
 ## 01 · Python
 
@@ -12,7 +18,7 @@
 
 ### Python 入门
 
-[Python 入门与环境笔记](Python学习笔记_Colab交互版/README.md) · 13 讲、导读与环境笔记、3 篇附录，每篇均有 Open in Colab 按钮。
+[Python 入门与环境笔记](Python学习笔记_Colab交互版/README.md) · 13 讲、本机环境笔记、3 篇附录，每篇均有 Open in Colab 按钮。
 
 ### 基础语法与数据处理
 

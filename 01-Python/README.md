@@ -8,7 +8,7 @@
 
 ### Python 入门
 
-[Python 入门与环境笔记](../Python学习笔记_Colab交互版/README.md) · 13 讲、导读与环境笔记、3 篇附录，每篇均有 Open in Colab 按钮。
+[Python 入门与环境笔记](../Python学习笔记_Colab交互版/README.md) · 13 讲、本机环境笔记、3 篇附录，每篇均有 Open in Colab 按钮。
 
 ### 基础语法与数据处理
 

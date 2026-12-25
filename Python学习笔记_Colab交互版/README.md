@@ -1,17 +1,20 @@
 # Python 学习笔记 · Colab 交互版
 
-点击下表中的 **Open in Colab** 即可打开对应笔记。也可以在 Colab 的「文件 → 上传笔记本」中选择解压后的单份 .ipynb。每讲可独立打开，建议从第一个单元格顺序运行。按 Shift + Enter 运行并继续。
+## 用 Colab 运行笔记
+
+1. 在目录点击 **Colab**，或打开一讲，点击顶部的 **Open in Colab**。按提示登录 Google 账号。
+2. 从上往下点击代码左侧的 ▶，或按 **Shift + Enter** 运行当前单元并跳到下一个。首次运行时等待连接完成。
+3. 想保留练习结果，先选「文件 → 在云端硬盘中保存副本」，再在副本里修改和运行。
 
 - 输入示例预填了数据，取消 input 所在行的注释即可手动输入。
 - 错误实验会捕获预期异常。部分原始回溯保留在实验后，版本不同可能导致提示略有差异。
 - 环境路径取决于当前解释器。Windows 和 Git 命令仅供本地参考。运行示例使用 Python 3.10+ 和 NumPy。
 - 章节链接供保留目录结构的仓库使用。单独上传时，可按文件名打开下一讲。
 
-## 学习导航与环境
+## 本机环境
 
 | 笔记 | 在线运行 |
 |---|---|
-| [00地图](00%E5%9C%B0%E5%9B%BE.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cauchy710/python-pytorch-learning/blob/main/Python%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0_Colab%E4%BA%A4%E4%BA%92%E7%89%88/00%E5%9C%B0%E5%9B%BE.ipynb) |
 | [001Python 本机状态](001Python%20%E6%9C%AC%E6%9C%BA%E7%8A%B6%E6%80%81.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cauchy710/python-pytorch-learning/blob/main/Python%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0_Colab%E4%BA%A4%E4%BA%92%E7%89%88/001Python%20%E6%9C%AC%E6%9C%BA%E7%8A%B6%E6%80%81.ipynb) |
 
 ## Python 基础
